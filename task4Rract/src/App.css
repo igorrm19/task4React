@@ -1,0 +1,10 @@
+.container {
+    background-color: rgba(9, 100, 82, 0.582);
+    color: #ffffff;
+    height: 300px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
