@@ -17,15 +17,20 @@ function App() {
       <div className="container">
         <h1>Live Preview Feedback</h1>
         <form onSubmit={handleSubmit}>
-          <label htmlFor="name">Name</label>
-          <input type="text" id="name" value={name} onChange={(e) => setName(e.target.value)} />
-          <label htmlFor="coments">Coments</label>
-          <textarea id="coments" value={coments} onChange={(e) => setComents(e.target.value)}></textarea>
+          <label >Name</label>
+          <input type="text" name="name" value={name} onChange={(e) => setName(e.target.value)} />
+          <label >Coments</label>
+          <textarea name="coments" value={coments} onChange={(e) => setComents(e.target.value)}></textarea>
+
           <button type="submit">Submit</button>
+
+
+          <div className="linha"></div>
           <div className="preview">
-            <p className="preview__name">Name: {name}</p>
+            <p className="preview__name">Nome: {name}</p>
             <p className="preview__coments">Coments: {coments}</p>
           </div>
+
         </form>
       </div>
     </>
