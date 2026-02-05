@@ -17,18 +17,18 @@ function App() {
       <div className="container">
         <h1>Live Preview Feedback</h1>
         <form onSubmit={handleSubmit}>
-          <label >Name</label>
+          <label >Nome</label>
           <input type="text" name="name" value={name} onChange={(e) => setName(e.target.value)} />
-          <label >Coments</label>
+          <label >Comentarios</label>
           <textarea name="coments" value={coments} onChange={(e) => setComents(e.target.value)}></textarea>
 
-          <button type="submit">Submit</button>
+          <button type="submit">Enviar</button>
 
 
           <div className="linha"></div>
           <div className="preview">
             <p className="preview__name">Nome: {name}</p>
-            <p className="preview__coments">Coments: {coments}</p>
+            <p className="preview__coments">Comentarios: {coments}</p>
           </div>
 
         </form>
