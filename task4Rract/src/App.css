@@ -1,10 +1,68 @@
 .container {
     background-color: rgba(9, 100, 82, 0.582);
     color: #ffffff;
-    height: 300px;
-    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    height: 600px;
+    width: 600px;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 70%;
+    width: 70%;
+    gap: 10px;
+}
+
+input[type="text"] {
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+    width: 100%;
+    max-width: 300px;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #00ffea;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 255, 234, 0.5);
+}
+
+textarea {
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+    width: 100%;
+    max-width: 300px;
+    transition: all 0.3s ease;
+}
+
+textarea:focus {
+    border-color: #00ffea;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 255, 234, 0.5);
+}
+
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    background-color: #00ffea;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
